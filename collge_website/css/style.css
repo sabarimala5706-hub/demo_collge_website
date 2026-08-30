@@ -1,0 +1,563 @@
+/* =========================================================
+   SIES COLLEGE WEBSITE - MAIN CSS
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #333333;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* =========================================================
+   TOP HEADER
+   ========================================================= */
+
+.top-header {
+    background-color: #d96b0b;
+    padding: 10px 20px;
+    min-height: 55px;
+}
+
+.top-header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    margin-right: 22px;
+}
+
+.top-header a:hover {
+    color: #ffe0b2;
+}
+
+.prospectus {
+    background-color: #b9471f;
+    color: white !important;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   ANNOUNCEMENT BAR
+   ========================================================= */
+
+.announcements-bar {
+    background-color: #fff3d6;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.announcement-label {
+    background-color: #b9471f;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.announcement-scroll {
+    overflow: hidden;
+    margin-left: 20px;
+}
+
+.announcement-content {
+    white-space: nowrap;
+    animation: announcement-scroll 25s linear infinite;
+}
+
+.announcement-content span {
+    margin-right: 60px;
+}
+
+.announcement-content a {
+    color: #222;
+    text-decoration: none;
+}
+
+@keyframes announcement-scroll {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+
+/* =========================================================
+   COLLEGE HEADER
+   ========================================================= */
+
+.college-header {
+    background-color: #ffffff;
+    padding: 15px 30px;
+}
+
+.logo-container img {
+    width: 300px;
+    height: auto;
+}
+
+.college-info {
+    text-align: center;
+}
+
+.college-info h1 {
+    color: #d96b0b;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+    font-weight: bold;
+}
+
+.college-name {
+    color: #d96b0b;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.college-name span {
+    font-size: 28px;
+}
+
+
+/* =========================================================
+   MAIN NAVIGATION
+   ========================================================= */
+
+.main-nav {
+    background-color: #d96b0b;
+    width: 100%;
+}
+
+.main-navbar {
+    background-color: #d96b0b;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 17px 14px;
+    display: block;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.main-navbar a:hover {
+    background-color: #b9471f;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   BREADCRUMB
+   ========================================================= */
+
+.breadcrumb-section {
+    background-color: #ffffff;
+    border-top: 2px solid #d96b0b;
+    padding: 25px 0;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+}
+
+.breadcrumb a {
+    color: #d96b0b;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #b9471f;
+}
+
+.breadcrumb .separator {
+    color: #777777;
+}
+
+.breadcrumb .current-page {
+    color: #555555;
+}
+
+
+/* =========================================================
+   PAGE CONTENT
+   ========================================================= */
+
+.page-content {
+    padding: 40px 0;
+}
+
+.page-title {
+    color: #d96b0b;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.page-content p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+   ========================================================= */
+
+.section-title {
+    color: #d96b0b;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #d96b0b;
+    margin: 10px auto;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    color: #d96b0b;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* =========================================================
+   COMMITTEES
+   ========================================================= */
+
+.committee-section {
+    padding: 40px 0;
+}
+
+.committee-card {
+    background-color: #ffffff;
+    border-left: 5px solid #d96b0b;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+.committee-card h3 {
+    color: #d96b0b;
+    margin-bottom: 10px;
+}
+
+.committee-card a {
+    color: #555555;
+    text-decoration: none;
+}
+
+.committee-card a:hover {
+    color: #d96b0b;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn-sies {
+    background-color: #d96b0b;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-sies:hover {
+    background-color: #b9471f;
+    color: white;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 45px 0 20px;
+}
+
+.footer h4 {
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.footer a {
+    color: #dddddd;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #d96b0b;
+}
+
+.footer p {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    border-top: 1px solid #555555;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    color: #cccccc;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 992px) {
+
+    .college-header {
+        text-align: center;
+    }
+
+    .logo-container {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .college-name {
+        font-size: 26px;
+    }
+
+    .college-name span {
+        font-size: 22px;
+    }
+
+    .main-navbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .main-navbar a {
+        text-align: center;
+    }
+
+    .breadcrumb {
+        font-size: 24px;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .top-header {
+        text-align: center;
+    }
+
+    .top-header a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .announcement-label {
+        font-size: 14px;
+    }
+
+    .college-name {
+        font-size: 22px;
+    }
+
+    .college-name span {
+        font-size: 19px;
+    }
+
+    .logo-container img {
+        width: 220px;
+    }
+
+    .breadcrumb {
+        font-size: 20px;
+    }
+}
+/* =========================================
+   IQAC PAGE
+   ========================================= */
+
+.iqac-page {
+    background-color: #ffffff;
+    padding: 50px 0;
+}
+
+/* Main Heading */
+
+.iqac-heading {
+    text-align: center;
+    padding: 20px 0 40px;
+}
+
+.iqac-heading h1 {
+    color: #d96b0b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 38px;
+    margin: 0 0 10px;
+}
+
+.iqac-heading p {
+    color: #666666;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0;
+}
+
+
+/* Content Sections */
+
+.iqac-section {
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    padding: 0 25px;
+}
+
+.iqac-section h2 {
+    color: #d96b0b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    border-bottom: 2px solid #d96b0b;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.iqac-section p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444444;
+}
+
+.iqac-section li {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444444;
+    margin-bottom: 5px;
+}
+
+
+/* IQAC Table */
+
+.iqac-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+.iqac-table th {
+    background-color: #d96b0b;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.iqac-table td {
+    padding: 14px;
+    border: 1px solid #dddddd;
+}
+
+.iqac-table tr:nth-child(even) {
+    background-color: #fff7ed;
+}
+
+
+/* Reports */
+
+.document-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.document-list a {
+    display: block;
+    color: #d96b0b;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    padding: 14px 18px;
+    border: 1px solid #dddddd;
+    background-color: #ffffff;
+}
+
+.document-list a:hover {
+    background-color: #fff3e6;
+    color: #b9471f;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .iqac-heading h1 {
+        font-size: 30px;
+    }
+
+    .iqac-section h2 {
+        font-size: 24px;
+    }
+
+    .iqac-table {
+        font-size: 14px;
+    }
+
+}
